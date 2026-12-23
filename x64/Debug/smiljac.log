@@ -1,0 +1,4 @@
+﻿  bullet.cpp
+C:\Users\Korisnik\source\repos\smiljac\smiljac\bullet.cpp(35,40): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Korisnik\source\repos\smiljac\smiljac\bullet.cpp(35,26): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  smiljac.vcxproj -> C:\Users\Korisnik\source\repos\smiljac\x64\Debug\smiljac.exe
